@@ -1,10 +1,50 @@
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
+1. Loyal
+2. Kind
+3. Leaderly
+4. Generous
+5. Creative
+6. Funny
+7. Writer
+8. Designer
+9. Editor
+10. Politician
+11. Connected
+12. Informed
+13. Passionate
+14. Animal-lover
+15. Dependable
+16. Adventurous
+17. Appreciative
+18. Articulate
+19. Capable
+20. Balanced
+21. Clear-headed
+22. Courageous
+23. Considerate
+24. Cooperative
+25. Decisive
+26. Dedicated
+27. Disciplined
+28. Energetic
+29. Empathetic
+30. Exciting
+31. Confident
+32. Flexible
+33. Friendly
+34. Generous
+35. Hardworking
+36. Knowledgable
+37. Mature
+38. Organized
+39. Perceptive
+40. Practical
+41. Purposeful
+42. Strategic
+43. Resourceful
+44. Responsible
+45. Self-critical
+46. Tolerant
+47. Understanding
+48. Ambitious
+49. Determined
+50. Frugal
